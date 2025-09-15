@@ -1,0 +1,3 @@
+super user ->  
+user name = sanjana
+password = tweetclone123
